@@ -1,0 +1,7 @@
+{
+  "model_type": "TF-IDF + LogisticRegression",
+  "features": "char_wb ngrams (2,4)",
+  "nepali_f1": 0.6943657943657945,
+  "english_f1": 0.7678789439152209,
+  "note": "mBERT replaced with TF-IDF due to network constraints during development"
+}

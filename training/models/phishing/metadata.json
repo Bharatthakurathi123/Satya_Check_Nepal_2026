@@ -1,0 +1,75 @@
+{
+  "dataset": "E:\\SatyaCheck\\phish\\Phishing_Detection_Using_Machine_Learning\\dataset\\phishing.csv",
+  "feature_columns": [
+    "UsingIP",
+    "LongURL",
+    "ShortURL",
+    "Symbol@",
+    "Redirecting//",
+    "PrefixSuffix-",
+    "SubDomains",
+    "HTTPS",
+    "DomainRegLen",
+    "Favicon",
+    "NonStdPort",
+    "HTTPSDomainURL",
+    "RequestURL",
+    "AnchorURL",
+    "LinksInScriptTags",
+    "ServerFormHandler",
+    "InfoEmail",
+    "AbnormalURL",
+    "WebsiteForwarding",
+    "StatusBarCust",
+    "DisableRightClick",
+    "UsingPopupWindow",
+    "IframeRedirection",
+    "AgeofDomain",
+    "DNSRecording",
+    "WebsiteTraffic",
+    "PageRank",
+    "GoogleIndex",
+    "LinksPointingToPage",
+    "StatsReport"
+  ],
+  "best_model": "random_forest",
+  "best_f1_score": 0.9746492812066156,
+  "models": {
+    "logistic_regression": {
+      "accuracy": 0.9357853482062104,
+      "f1_score": 0.9358257448494824,
+      "classification_report": "              precision    recall  f1-score   support\n\n          -1       0.92      0.93      0.93      1469\n           1       0.95      0.94      0.94      1848\n\n    accuracy                           0.94      3317\n   macro avg       0.93      0.94      0.94      3317\nweighted avg       0.94      0.94      0.94      3317\n",
+      "training_seconds": 0.06
+    },
+    "svc": {
+      "accuracy": 0.9586976183298161,
+      "f1_score": 0.9586873360146874,
+      "classification_report": "              precision    recall  f1-score   support\n\n          -1       0.96      0.95      0.95      1469\n           1       0.96      0.96      0.96      1848\n\n    accuracy                           0.96      3317\n   macro avg       0.96      0.96      0.96      3317\nweighted avg       0.96      0.96      0.96      3317\n",
+      "training_seconds": 5.38
+    },
+    "decision_tree": {
+      "accuracy": 0.9602050045221586,
+      "f1_score": 0.9602105001252352,
+      "classification_report": "              precision    recall  f1-score   support\n\n          -1       0.95      0.96      0.96      1469\n           1       0.97      0.96      0.96      1848\n\n    accuracy                           0.96      3317\n   macro avg       0.96      0.96      0.96      3317\nweighted avg       0.96      0.96      0.96      3317\n",
+      "training_seconds": 0.04
+    },
+    "random_forest": {
+      "accuracy": 0.9746759119686463,
+      "f1_score": 0.9746492812066156,
+      "classification_report": "              precision    recall  f1-score   support\n\n          -1       0.98      0.96      0.97      1469\n           1       0.97      0.98      0.98      1848\n\n    accuracy                           0.97      3317\n   macro avg       0.98      0.97      0.97      3317\nweighted avg       0.97      0.97      0.97      3317\n",
+      "training_seconds": 0.88
+    },
+    "knn": {
+      "accuracy": 0.9427193246909858,
+      "f1_score": 0.942685948480273,
+      "classification_report": "              precision    recall  f1-score   support\n\n          -1       0.94      0.93      0.93      1469\n           1       0.94      0.95      0.95      1848\n\n    accuracy                           0.94      3317\n   macro avg       0.94      0.94      0.94      3317\nweighted avg       0.94      0.94      0.94      3317\n",
+      "training_seconds": 1.91
+    },
+    "gradient_boosting": {
+      "accuracy": 0.9562858004220681,
+      "f1_score": 0.9562345185752897,
+      "classification_report": "              precision    recall  f1-score   support\n\n          -1       0.96      0.94      0.95      1469\n           1       0.95      0.97      0.96      1848\n\n    accuracy                           0.96      3317\n   macro avg       0.96      0.95      0.96      3317\nweighted avg       0.96      0.96      0.96      3317\n",
+      "training_seconds": 0.77
+    }
+  }
+}

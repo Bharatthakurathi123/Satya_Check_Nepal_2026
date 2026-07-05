@@ -1,0 +1,25 @@
+fastapi
+uvicorn
+requests
+beautifulsoup4
+ddgs
+googlesearch-python
+wikipedia-api
+tldextract
+pandas
+scikit-learn
+numpy
+joblib
+python-dotenv
+langdetect
+pytest
+pytest-asyncio
+python-multipart
+google-generativeai
+
+# Persistence + auth (accounts, history, feedback, admin dashboard)
+sqlalchemy
+psycopg2-binary
+bcrypt
+pyjwt
+email-validator
