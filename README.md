@@ -34,7 +34,7 @@ SatyaCheck/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/ritesharyal666/SatyaCheck.git
+git clone https://github.com/Bharatthakurathi123/Satya_Check_Nepal_2026.git
 cd SatyaCheck
 ```
 
